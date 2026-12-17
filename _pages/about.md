@@ -19,6 +19,8 @@ redirect_from:
 
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉 Our [ProxyPilot](https://ycc-david.github.io/ProxyPilot/) [preprint](https://arxiv.org/abs/2612.12375) explores how physical adversarial patches affect robot policies.
+- *2026.10*: &nbsp;🎉 Our [BitNest](https://ycc-david.github.io/BitNest/) [preprint](https://arxiv.org/abs/2610.02800) explores how sharing weights between draft and target models reduces memory use during LLM inference.
 - *2026.05*: &nbsp;🎉🎉My paper is accepted to GLSVLSI 2026.
 - *2026.02*: &nbsp;🎉🎉Our paper is accepted to CVPR 2026.
 - *2025.08*: &nbsp;🎉🎉Join University of Georgia School of computing as a PhD student.
@@ -28,6 +30,20 @@ redirect_from:
 # 📝 Publications 
 
 <div class="my-publications">
+
+  <div class="my-publication">
+    <div class="my-pub-tag">arXiv 2026</div>
+    <p class="my-pub-title"><a href="https://arxiv.org/abs/2612.12375">ProxyPilot: Render-Aware Physical Adversarial Patches for Robot Policies</a></p>
+    <p class="my-pub-authors"><strong>Chence Yang</strong>, Y Lei, X Yang, J Luo, Y Gao, C Zhang, J Lin, W Chen, Y Wang, G Yuan</p>
+    <p class="my-pub-venue">arXiv preprint arXiv:2612.12375, 2026</p>
+  </div>
+
+  <div class="my-publication">
+    <div class="my-pub-tag">arXiv 2026</div>
+    <p class="my-pub-title"><a href="https://arxiv.org/abs/2610.02800">BitNest: Bit-Nested Speculative Decoding for Memory-Efficient LLM Inference Acceleration</a></p>
+    <p class="my-pub-authors"><strong>Chence Yang</strong>, N Cheng, A Akbari, Q Tan, Q Zhu, C Zhang, C Yang, Y Wang, W Niu, J Wang, J Lu, G Yuan</p>
+    <p class="my-pub-venue">arXiv preprint arXiv:2610.02800, 2026</p>
+  </div>
 
   <div class="my-publication">
     <div class="my-pub-tag">GLSVLSI 2026</div>
