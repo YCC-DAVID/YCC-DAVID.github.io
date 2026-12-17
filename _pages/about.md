@@ -24,6 +24,7 @@ redirect_from:
 - *2026.12*: &nbsp;🎉 Our [PAT preprint](https://arxiv.org/abs/2612.04896) introduces a local agent that teaches its own vision-language-action model.
 - *2026.10*: &nbsp;🎉 My [BitNest](https://ycc-david.github.io/BitNest/) [preprint](https://arxiv.org/abs/2610.02800) explores how sharing weights between draft and target models reduces memory use during LLM inference.
 - *2026.09*: &nbsp;🎉 Our [AnchorReasoning preprint](https://arxiv.org/abs/2609.28366) introduces a dataset for visual grounding and causal reasoning in rare driving scenarios.
+- *2026.05*: &nbsp;🎉 Our [PhyWorld preprint](https://arxiv.org/abs/2605.19242) introduces a world model for generating videos that follow the laws of physics.
 - *2026.05*: &nbsp;🎉🎉My paper is accepted to GLSVLSI 2026.
 - *2026.02*: &nbsp;🎉🎉Our paper is accepted to CVPR 2026.
 - *2025.08*: &nbsp;🎉🎉Join University of Georgia School of computing as a PhD student.
