@@ -21,6 +21,7 @@ redirect_from:
 # 🔥 News
 - **ICLR 2027**: &nbsp;🎉 Our paper [BitNest](https://arxiv.org/abs/2610.02800) has been accepted at ICLR 2027! [Project page](https://ycc-david.github.io/BitNest/)
 - *2026.12*: &nbsp;🎉 Our [ProxyPilot](https://ycc-david.github.io/ProxyPilot/) [preprint](https://arxiv.org/abs/2612.12375) explores how physical adversarial patches affect robot policies.
+- *2026.10*: &nbsp;🎉 Our [BitNest](https://ycc-david.github.io/BitNest/) [preprint](https://arxiv.org/abs/2610.02800) explores how sharing weights between draft and target models reduces memory use during LLM inference.
 - *2026.05*: &nbsp;🎉🎉My paper is accepted to GLSVLSI 2026.
 - *2026.02*: &nbsp;🎉🎉Our paper is accepted to CVPR 2026.
 - *2025.08*: &nbsp;🎉🎉Join University of Georgia School of computing as a PhD student.
