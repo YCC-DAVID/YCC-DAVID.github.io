@@ -36,80 +36,113 @@ redirect_from:
 <div class="my-publications">
 
   <div class="my-publication">
-    <div class="my-pub-tag">ICLR 2027</div>
-    <p class="my-pub-title"><a href="https://arxiv.org/abs/2610.02800">BitNest: Bit-Nested Speculative Decoding for Memory-Efficient LLM Inference Acceleration</a></p>
-    <p class="my-pub-authors"><strong>Chence Yang</strong>, N Cheng, A Akbari, Q Tan, Q Zhu, C Zhang, C Yang, Y Wang, W Niu, J Wang, J Lu, G Yuan</p>
-    <p class="my-pub-venue">Accepted at the International Conference on Learning Representations (ICLR), 2027</p>
+    <img class="my-pub-thumb" src="images/papers/bitnest.png" alt="" loading="lazy" decoding="async" />
+    <div class="my-pub-info">
+      <div class="my-pub-tag">ICLR 2027</div>
+      <p class="my-pub-title"><a href="https://arxiv.org/abs/2610.02800">BitNest: Bit-Nested Speculative Decoding for Memory-Efficient LLM Inference Acceleration</a></p>
+      <p class="my-pub-authors"><strong>Chence Yang</strong>, N Cheng, A Akbari, Q Tan, Q Zhu, C Zhang, C Yang, Y Wang, W Niu, J Wang, J Lu, G Yuan</p>
+      <p class="my-pub-venue">Accepted at the International Conference on Learning Representations (ICLR), 2027</p>
+    </div>
   </div>
 
   <div class="my-publication">
-    <div class="my-pub-tag">arXiv 2026</div>
-    <p class="my-pub-title"><a href="https://arxiv.org/abs/2612.12375">ProxyPilot: Render-Aware Physical Adversarial Patches for Robot Policies</a></p>
-    <p class="my-pub-authors"><strong>Chence Yang</strong>, Y Lei, X Yang, J Luo, Y Gao, C Zhang, J Lin, W Chen, Y Wang, G Yuan</p>
-    <p class="my-pub-venue">arXiv preprint arXiv:2612.12375, 2026</p>
+    <img class="my-pub-thumb" src="images/papers/proxypilot.png" alt="" loading="lazy" decoding="async" />
+    <div class="my-pub-info">
+      <div class="my-pub-tag">arXiv 2026</div>
+      <p class="my-pub-title"><a href="https://arxiv.org/abs/2612.12375">ProxyPilot: Render-Aware Physical Adversarial Patches for Robot Policies</a></p>
+      <p class="my-pub-authors"><strong>Chence Yang</strong>, Y Lei, X Yang, J Luo, Y Gao, C Zhang, J Lin, W Chen, Y Wang, G Yuan</p>
+      <p class="my-pub-venue">arXiv preprint arXiv:2612.12375, 2026</p>
+    </div>
   </div>
 
   <div class="my-publication">
-    <div class="my-pub-tag">arXiv 2026</div>
-    <p class="my-pub-title"><a href="https://arxiv.org/abs/2612.04896">PAT: A Local Physical Agent That Teaches Its Own VLA</a></p>
-    <p class="my-pub-authors">J Lin, S Ma, Y Qi, J Luo, X Yang, <strong>Chence Yang</strong>, S Fang, G Yuan, Y Wang</p>
-    <p class="my-pub-venue">arXiv preprint arXiv:2612.04896, 2026</p>
+    <img class="my-pub-thumb" src="images/papers/pat.png" alt="" loading="lazy" decoding="async" />
+    <div class="my-pub-info">
+      <div class="my-pub-tag">arXiv 2026</div>
+      <p class="my-pub-title"><a href="https://arxiv.org/abs/2612.04896">PAT: A Local Physical Agent That Teaches Its Own VLA</a></p>
+      <p class="my-pub-authors">J Lin, S Ma, Y Qi, J Luo, X Yang, <strong>Chence Yang</strong>, S Fang, G Yuan, Y Wang</p>
+      <p class="my-pub-venue">arXiv preprint arXiv:2612.04896, 2026</p>
+    </div>
   </div>
 
   <div class="my-publication">
-    <div class="my-pub-tag">arXiv 2026</div>
-    <p class="my-pub-title"><a href="https://arxiv.org/abs/2609.28366">AnchorReasoning: A Visual Grounding and Causal Reasoning Dataset in Long-Tail Autonomous Driving Scenarios</a></p>
-    <p class="my-pub-authors">Z Bao, W Zhao, T Zhu, H Que, <strong>Chence Yang</strong>, G Yuan, Q Li</p>
-    <p class="my-pub-venue">arXiv preprint arXiv:2609.28366, 2026</p>
+    <img class="my-pub-thumb" src="images/papers/anchor.png" alt="" loading="lazy" decoding="async" />
+    <div class="my-pub-info">
+      <div class="my-pub-tag">arXiv 2026</div>
+      <p class="my-pub-title"><a href="https://arxiv.org/abs/2609.28366">AnchorReasoning: A Visual Grounding and Causal Reasoning Dataset in Long-Tail Autonomous Driving Scenarios</a></p>
+      <p class="my-pub-authors">Z Bao, W Zhao, T Zhu, H Que, <strong>Chence Yang</strong>, G Yuan, Q Li</p>
+      <p class="my-pub-venue">arXiv preprint arXiv:2609.28366, 2026</p>
+    </div>
   </div>
 
   <div class="my-publication">
-    <div class="my-pub-tag">arXiv 2026</div>
-    <p class="my-pub-title"><a href="https://arxiv.org/abs/2605.19242">PhyWorld: Physics-Faithful World Model for Video Generation</a></p>
-    <p class="my-pub-authors">P Zhao, J Lin, T Rupprecht, Arash Akbari, <strong>Chence Yang</strong>, R Chowdhury, E Motamedi, Arman Akbari, Y He, C Wang, G Yuan, W Chen, Y Wang</p>
-    <p class="my-pub-venue">arXiv preprint arXiv:2605.19242, 2026</p>
+    <img class="my-pub-thumb" src="images/papers/phyworld.png" alt="" loading="lazy" decoding="async" />
+    <div class="my-pub-info">
+      <div class="my-pub-tag">arXiv 2026</div>
+      <p class="my-pub-title"><a href="https://arxiv.org/abs/2605.19242">PhyWorld: Physics-Faithful World Model for Video Generation</a></p>
+      <p class="my-pub-authors">P Zhao, J Lin, T Rupprecht, Arash Akbari, <strong>Chence Yang</strong>, R Chowdhury, E Motamedi, Arman Akbari, Y He, C Wang, G Yuan, W Chen, Y Wang</p>
+      <p class="my-pub-venue">arXiv preprint arXiv:2605.19242, 2026</p>
+    </div>
   </div>
 
   <div class="my-publication">
-    <div class="my-pub-tag">GLSVLSI 2026</div>
-    <p class="my-pub-title">Rethinking the Potential of Layer Freezing for DNN Training Efficiency</p>
-    <p class="my-pub-authors"><strong>Chence Yang</strong>, N Cheng, C Zhang, L Lu, Q Tan, S Li, A Li, X Tang, S Huang, ...</p>
-    <p class="my-pub-venue">Proceedings of the Great Lakes Symposium on VLSI, 2026, 772–778</p>
+    <img class="my-pub-thumb" src="images/papers/freezing.svg" alt="" loading="lazy" decoding="async" />
+    <div class="my-pub-info">
+      <div class="my-pub-tag">GLSVLSI 2026</div>
+      <p class="my-pub-title">Rethinking the Potential of Layer Freezing for DNN Training Efficiency</p>
+      <p class="my-pub-authors"><strong>Chence Yang</strong>, N Cheng, C Zhang, L Lu, Q Tan, S Li, A Li, X Tang, S Huang, ...</p>
+      <p class="my-pub-venue">Proceedings of the Great Lakes Symposium on VLSI, 2026, 772–778</p>
+    </div>
   </div>
 
   <div class="my-publication">
-    <div class="my-pub-tag">CVPR 2026</div>
-    <p class="my-pub-title">Roots Beneath the Cut: Uncovering the Risk of Concept Revival in Pruning-Based Unlearning for Diffusion Models</p>
-    <p class="my-pub-authors">C Zhang, Z Ding, <strong>Chence Yang</strong>, J Liu, X Zhai, S Huang, B Li, X Ma, J Lu, G Yuan</p>
-    <p class="my-pub-venue">Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, 2026</p>
+    <img class="my-pub-thumb" src="images/papers/roots.png" alt="" loading="lazy" decoding="async" />
+    <div class="my-pub-info">
+      <div class="my-pub-tag">CVPR 2026</div>
+      <p class="my-pub-title">Roots Beneath the Cut: Uncovering the Risk of Concept Revival in Pruning-Based Unlearning for Diffusion Models</p>
+      <p class="my-pub-authors">C Zhang, Z Ding, <strong>Chence Yang</strong>, J Liu, X Zhai, S Huang, B Li, X Ma, J Lu, G Yuan</p>
+      <p class="my-pub-venue">Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, 2026</p>
+    </div>
   </div>
 
   <div class="my-publication">
-    <div class="my-pub-tag">ICCAD 2025</div>
-    <p class="my-pub-title">Perturbation-efficient zeroth-order optimization for hardware-friendly on-device training</p>
-    <p class="my-pub-authors">Q Tan, SE Chang, R Xia, H Ji, <strong>Chence Yang</strong>, C Zhang, J Liu, Z Zhan, Z Fang, ...</p>
-    <p class="my-pub-venue">IEEE/ACM International Conference On Computer Aided Design, 2025</p>
+    <img class="my-pub-thumb" src="images/papers/zo.svg" alt="" loading="lazy" decoding="async" />
+    <div class="my-pub-info">
+      <div class="my-pub-tag">ICCAD 2025</div>
+      <p class="my-pub-title">Perturbation-efficient zeroth-order optimization for hardware-friendly on-device training</p>
+      <p class="my-pub-authors">Q Tan, SE Chang, R Xia, H Ji, <strong>Chence Yang</strong>, C Zhang, J Liu, Z Zhan, Z Fang, ...</p>
+      <p class="my-pub-venue">IEEE/ACM International Conference On Computer Aided Design, 2025</p>
+    </div>
   </div>
 
   <div class="my-publication">
-    <div class="my-pub-tag">GLSVLSI 2025</div>
-    <p class="my-pub-title">Towards memory-efficient and sustainable machine unlearning on edge using zeroth-order optimizer</p>
-    <p class="my-pub-authors">C Zhang, <strong>Chence Yang</strong>, Q Tan, J Liu, A Li, Y Wang, J Lu, J Wang, G Yuan</p>
-    <p class="my-pub-venue">Proceedings of the Great Lakes Symposium on VLSI, 2025, 227–232</p>
+    <img class="my-pub-thumb" src="images/papers/unlearning.svg" alt="" loading="lazy" decoding="async" />
+    <div class="my-pub-info">
+      <div class="my-pub-tag">GLSVLSI 2025</div>
+      <p class="my-pub-title">Towards memory-efficient and sustainable machine unlearning on edge using zeroth-order optimizer</p>
+      <p class="my-pub-authors">C Zhang, <strong>Chence Yang</strong>, Q Tan, J Liu, A Li, Y Wang, J Lu, J Wang, G Yuan</p>
+      <p class="my-pub-venue">Proceedings of the Great Lakes Symposium on VLSI, 2025, 227–232</p>
+    </div>
   </div>
 
   <div class="my-publication">
-    <div class="my-pub-tag">J-ESTCS 2025</div>
-    <p class="my-pub-title">A CMOS Compatible Energy Efficient 6T NV-SRAM Based Accelerator Employing Binary Neural Networks in 22 nm FDSOI Technology</p>
-    <p class="my-pub-authors">UH Irin, MM Azmir, MR Sarkar, <strong>Chence Yang</strong>, G Yuan, Y Yi, J Wang</p>
-    <p class="my-pub-venue">IEEE Journal on Emerging and Selected Topics in Circuits and Systems, 2025</p>
+    <img class="my-pub-thumb" src="images/papers/sram.svg" alt="" loading="lazy" decoding="async" />
+    <div class="my-pub-info">
+      <div class="my-pub-tag">J-ESTCS 2025</div>
+      <p class="my-pub-title">A CMOS Compatible Energy Efficient 6T NV-SRAM Based Accelerator Employing Binary Neural Networks in 22 nm FDSOI Technology</p>
+      <p class="my-pub-authors">UH Irin, MM Azmir, MR Sarkar, <strong>Chence Yang</strong>, G Yuan, Y Yi, J Wang</p>
+      <p class="my-pub-venue">IEEE Journal on Emerging and Selected Topics in Circuits and Systems, 2025</p>
+    </div>
   </div>
 
   <div class="my-publication">
-    <div class="my-pub-tag">Sensors &amp; Transducers 2021</div>
-    <p class="my-pub-title">A measurement method considering both phase noise and full frequency stability</p>
-    <p class="my-pub-authors">W Zhou, M Miao, H Liu, <strong>Chence Yang</strong>, B Qu</p>
-    <p class="my-pub-venue">Sensors &amp; Transducers, 254(7), 22–30, 2021</p>
+    <img class="my-pub-thumb" src="images/papers/phase.svg" alt="" loading="lazy" decoding="async" />
+    <div class="my-pub-info">
+      <div class="my-pub-tag">Sensors &amp; Transducers 2021</div>
+      <p class="my-pub-title">A measurement method considering both phase noise and full frequency stability</p>
+      <p class="my-pub-authors">W Zhou, M Miao, H Liu, <strong>Chence Yang</strong>, B Qu</p>
+      <p class="my-pub-venue">Sensors &amp; Transducers, 254(7), 22–30, 2021</p>
+    </div>
   </div>
 
 </div>

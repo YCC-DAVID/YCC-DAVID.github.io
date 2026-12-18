@@ -486,3 +486,35 @@
     font-size: 0.9rem !important;
   }
 }
+
+.my-publication {
+  display: grid;
+  grid-template-columns: 29% minmax(0, 1fr);
+  align-items: center;
+  gap: 1.3rem;
+}
+
+.my-publication .my-pub-thumb {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: contain;
+  margin: 0;
+  border-radius: 8px;
+}
+
+.my-pub-info {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 700px) {
+  .my-publication {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.9rem;
+  }
+
+  .my-publication .my-pub-thumb {
+    max-width: 360px;
+    justify-self: center;
+  }
+}
