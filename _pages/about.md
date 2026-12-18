@@ -86,7 +86,7 @@ redirect_from:
   </div>
 
   <div class="my-publication">
-    <img class="my-pub-thumb" src="images/papers/freezing.svg" alt="" loading="lazy" decoding="async" />
+    <img class="my-pub-thumb" src="images/papers/freezing.png" alt="Training stages before and after layer freezing and activation compression" loading="lazy" decoding="async" />
     <div class="my-pub-info">
       <div class="my-pub-tag">GLSVLSI 2026</div>
       <p class="my-pub-title">Rethinking the Potential of Layer Freezing for DNN Training Efficiency</p>
