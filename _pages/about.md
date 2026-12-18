@@ -19,7 +19,7 @@ redirect_from:
 
 
 # 🔥 News
-- **ICLR 2027**: &nbsp;🎉 My paper [BitNest](https://arxiv.org/abs/2610.02800) has been accepted at ICLR 2027! [Project page](https://ycc-david.github.io/BitNest/)
+- *2026.12*: &nbsp;🎉 My paper [BitNest](https://arxiv.org/abs/2610.02800) has been accepted at ICLR 2027! [Project page](https://ycc-david.github.io/BitNest/)
 - *2026.12*: &nbsp;My [ProxyPilot](https://ycc-david.github.io/ProxyPilot/) [preprint](https://arxiv.org/abs/2612.12375) explores how physical adversarial patches affect robot policies.
 - *2026.12*: &nbsp;Our [PAT preprint](https://arxiv.org/abs/2612.04896) introduces a local agent that teaches its own vision-language-action model.
 - *2026.10*: &nbsp;My [BitNest](https://ycc-david.github.io/BitNest/) [preprint](https://arxiv.org/abs/2610.02800) explores how sharing weights between draft and target models reduces memory use during LLM inference.
